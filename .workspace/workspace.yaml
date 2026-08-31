@@ -1,0 +1,11 @@
+version: 1
+id: example-workspace
+name: example-workspace
+repositories:
+  - name: example-workspace
+    path: .
+    role: primary
+    context: true
+context:
+  revision: 1
+

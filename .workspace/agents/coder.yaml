@@ -1,0 +1,20 @@
+name: coder
+provider: command
+command:
+  - node
+  - fake-agent.mjs
+instructions: |
+  Make the requested change in the isolated worktree. Keep the change small,
+  inspectable, and limited to the primary repository.
+skills: []
+context_scope:
+  repositories: all
+mutation_scope:
+  repositories: primary
+resource_policy: {}
+integration_policy:
+  mode: manual-or-local-git
+concurrency: allow
+validation: []
+ports: []
+

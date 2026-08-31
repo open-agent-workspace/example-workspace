@@ -1,0 +1,3 @@
+# SQLite, logs, worktrees, and process records are disposable runtime state.
+runtime/
+

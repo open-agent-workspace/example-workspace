@@ -1,0 +1,6 @@
+# The workspace keeps mutable coordination state outside durable history.
+.workspace/runtime/
+
+# Local editor and platform noise.
+.DS_Store
+
